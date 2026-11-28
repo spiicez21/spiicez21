@@ -29,10 +29,10 @@ Minimal aesthetics, maximum experience.
 
 <div align="center">
 
-<a href="https://github.com/spiicez21"><img width="23%" src="./assets/btn-github.svg" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/yugabharathi21/"><img width="23%" src="./assets/btn-linkedin.svg" alt="LinkedIn"/></a>
-<a href="https://spicez21.netlify.app"><img width="23%" src="./assets/btn-portfolio.svg" alt="Portfolio"/></a>
-<a href="https://discord.com/users/sodaputtiplayz21"><img width="23%" src="./assets/btn-discord.svg" alt="Discord"/></a>
+<a href="https://github.com/spiicez21"><img width="23%" src="./assets/link-github.svg" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/yugabharathi21/"><img width="23%" src="./assets/link-linkedin.svg" alt="LinkedIn"/></a>
+<a href="https://spicez21.netlify.app"><img width="23%" src="./assets/link-portfolio.svg" alt="Portfolio"/></a>
+<a href="https://discord.com/users/sodaputtiplayz21"><img width="23%" src="./assets/link-discord.svg" alt="Discord"/></a>
 
 </div>
 
